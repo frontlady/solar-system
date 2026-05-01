@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackStar</title>
+    <link rel="stylesheet" href="cosmos.css">
+    
+</head>
+<body>
+    <div class="solar-system">
+          <img src="solar-system.png" alt="solar system" class="solar-system-bg">
+    <button class="planet" id="Sun"><img src="Sunn.png" alt="Sun"> </button>
+    <button class="planet" id="Mercury"><img src="mercury.png" alt="mercury"></button>
+<button class="planet" id="Venus"><img src="venuss.png" alt="venus"> </button>
+<button class="planet" id="Earth"> <img src="Earth.png"></button>
+<button class="planet" id="Mars"><img src="Mars.jpg"></button>
+<button class="planet" id="Jupiter"><img src="Jupiter.png"></button>
+<button class="planet" id="Saturn"><img src="saturnn.png"></button>
+<button class="planet" id="Uranium"><img src="uranium.png"></button>
+<button class="planet" id="Neptune"><img src="Neptune.png"></button>         
+</div>
+<div class="planets-list">
+    <!-- Меркурий -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="mercury.png" alt="Меркурий">
+        </div>
+        <div class="planet-info">
+            <h2>Меркурий</h2>
+            <p>Ближайшая к Солнцу планета. Дневная температура достигает +430°C, а ночью падает до -180°C.</p>
+        </div>
+    </div>
+
+    <!-- Венера -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="venuss.png" alt="Венера">
+        </div>
+        <div class="planet-info">
+            <h2>Венера</h2>
+            <p>Самая горячая планета с температурой около +470°C. Окутана плотной атмосферой из углекислого газа.</p>
+        </div>
+    </div>
+
+    <!-- Земля -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="earth.png" alt="Земля">
+        </div>
+        <div class="planet-info">
+            <h2>Земля</h2>
+            <p>Наш дом. Единственная известная планета, на которой существует жизнь.</p>
+        </div>
+    </div>
+
+    <!-- Марс -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="Mars.jpg" alt="Марс">
+        </div>
+        <div class="planet-info">
+            <h2>Марс</h2>
+            <p>Красная планета. Здесь находится самая высокая гора в Солнечной системе — Олимп (21 км).</p>
+        </div>
+    </div>
+
+    <!-- Юпитер -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="jupiter.png" alt="Юпитер">
+        </div>
+        <div class="planet-info">
+            <h2>Юпитер</h2>
+            <p>Самая большая планета-гигант. Состоит в основном из газа, имеет Большое красное пятно — гигантский шторм.</p>
+        </div>
+    </div>
+
+    <!-- Сатурн -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="saturnn.png" alt="Сатурн">
+        </div>
+        <div class="planet-info">
+            <h2>Сатурн</h2>
+            <p>Известен своими кольцами, состоящими из льда и камней.</p>
+        </div>
+    </div>
+
+    <!-- Уран -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="uranium.png" alt="Уран">
+        </div>
+        <div class="planet-info">
+            <h2>Уран</h2>
+            <p>Планета, вращающаяся «на боку». Имеет бледно-голубой цвет из-за метана в атмосфере.</p>
+        </div>
+    </div>
+
+    <!-- Нептун -->
+    <div class="planet-card">
+        <div class="planet-img">
+            <img src="neptune.png" alt="Нептун">
+        </div>
+        <div class="planet-info">
+            <h2>Нептун</h2>
+            <p>Самая ветреная планета, скорость ветра достигает 2100 км/ч. Тёмно-синего цвета.</p>
+        </div>
+    </div>
+
+    <div id="abc" style="width: 500px; height: 300px; background-color: yellow; display: none;">hjgjj</div>
+</div>
+<script>
+        const planetCards = document.querySelectorAll(".planet-card");
+        const elem = document.getElementById("abc");
+        const sun = document.getElementById("Sun");
+
+        sun.addEventListener("click", () => {
+            sun.textContent = "Солнце"
+        })
+
+        let isRed = false;
+
+        planetCards.forEach(p => {
+            p.addEventListener("click", () => {
+            if(isRed)
+            {
+                p.style.backgroundColor = "black"
+                isRed = false
+                elem.style.display = "none"
+            }
+            else{
+                p.style.backgroundColor = "red"
+                isRed = true;
+                elem.style.display = "block"
+            }
+    })
+})
+    </script>
+    <h1> ПОКА </h1>
+</body>
+</html>
